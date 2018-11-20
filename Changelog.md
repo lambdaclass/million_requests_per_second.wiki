@@ -1,5 +1,3 @@
-# Changelog
-
 - 20-11-2018  
 Getting the following error when testing with Tsung 
 
