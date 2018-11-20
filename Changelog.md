@@ -1,0 +1,9 @@
+# Changelog
+
+- 20-11-2018  
+Getting the following error when testing with Tsung 
+
+```
+=ERROR REPORT==== 20-Nov-2018::18:44:44 ===
+Ranch listener mrps had connection process started with mrps_protocol:start_link/4 at <0.3113.0> exit with reason: {{badmatch,{error,timeout}},[{mrps_protocol,handle_cast,2,[{file,"/root/million_requests_per_second/src/mrps_protocol.erl"},{line,29}]},{gen_server,try_dispatch,4,[{file,"gen_server.erl"},{line,616}]},{gen_server,handle_msg,6,[{file,"gen_server.erl"},{line,686}]},{proc_lib,init_p_do_apply,3,[{file,"proc_lib.erl"},{line,247}]}]}
+```
