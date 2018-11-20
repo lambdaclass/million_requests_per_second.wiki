@@ -1,5 +1,5 @@
 ## 20-11-2018  
-Getting the following error when testing with Tsung 
+* Getting the following error when testing with Tsung 
 
 ```
 =ERROR REPORT==== 20-Nov-2018::18:44:44 ===
@@ -13,4 +13,5 @@ Transport.send(Socket, Message)
 
 Some messages will not be sent due to timeout errors
 
+* Error starting Tsung in Debian fixed in [this issue](https://github.com/processone/tsung/issues/276)
 
